@@ -1,0 +1,161 @@
+{
+    "model_name": "ClientIQ Churn Transformer",
+    "architecture": "ClientIQFeatureTransformer",
+    "forward_signature": "(x)",
+    "input_shape_per_customer": [
+        10,
+        1
+    ],
+    "feature_order": [
+        "age",
+        "total_orders",
+        "total_spend_usd",
+        "avg_order_value_usd",
+        "days_since_last_purchase",
+        "reviews_given",
+        "avg_review_score",
+        "returns_made",
+        "wishlist_items",
+        "newsletter_subscribed"
+    ],
+    "feature_count": 10,
+    "scaler_type": "StandardScaler",
+    "scaler_feature_count": 10,
+    "scaler_feature_names": null,
+    "missing_value_medians": {
+        "age": 35.0,
+        "total_orders": 12.0,
+        "total_spend_usd": 849.38,
+        "avg_order_value_usd": 72.5,
+        "days_since_last_purchase": 41.0,
+        "reviews_given": 2.0,
+        "avg_review_score": 4.2,
+        "returns_made": 0.0,
+        "wishlist_items": 3.0,
+        "newsletter_subscribed": 1.0
+    },
+    "selected_validation_threshold": 0.7,
+    "decision_threshold": 0.7,
+    "threshold_configuration": {
+        "selected_threshold": 0.7,
+        "low_risk_upper_bound": 0.34158965945243835,
+        "medium_risk_upper_bound": 0.40342506766319275,
+        "selection_metric": "validation_f1",
+        "validation_f1": 0.3333333333333333
+    },
+    "model_parameter_shapes": {
+        "position_embedding": [
+            1,
+            10,
+            64
+        ],
+        "feature_projection.weight": [
+            64,
+            1
+        ],
+        "feature_projection.bias": [
+            64
+        ],
+        "encoder.layers.0.self_attn.in_proj_weight": [
+            192,
+            64
+        ],
+        "encoder.layers.0.self_attn.in_proj_bias": [
+            192
+        ],
+        "encoder.layers.0.self_attn.out_proj.weight": [
+            64,
+            64
+        ],
+        "encoder.layers.0.self_attn.out_proj.bias": [
+            64
+        ],
+        "encoder.layers.0.linear1.weight": [
+            128,
+            64
+        ],
+        "encoder.layers.0.linear1.bias": [
+            128
+        ],
+        "encoder.layers.0.linear2.weight": [
+            64,
+            128
+        ],
+        "encoder.layers.0.linear2.bias": [
+            64
+        ],
+        "encoder.layers.0.norm1.weight": [
+            64
+        ],
+        "encoder.layers.0.norm1.bias": [
+            64
+        ],
+        "encoder.layers.0.norm2.weight": [
+            64
+        ],
+        "encoder.layers.0.norm2.bias": [
+            64
+        ],
+        "encoder.layers.1.self_attn.in_proj_weight": [
+            192,
+            64
+        ],
+        "encoder.layers.1.self_attn.in_proj_bias": [
+            192
+        ],
+        "encoder.layers.1.self_attn.out_proj.weight": [
+            64,
+            64
+        ],
+        "encoder.layers.1.self_attn.out_proj.bias": [
+            64
+        ],
+        "encoder.layers.1.linear1.weight": [
+            128,
+            64
+        ],
+        "encoder.layers.1.linear1.bias": [
+            128
+        ],
+        "encoder.layers.1.linear2.weight": [
+            64,
+            128
+        ],
+        "encoder.layers.1.linear2.bias": [
+            64
+        ],
+        "encoder.layers.1.norm1.weight": [
+            64
+        ],
+        "encoder.layers.1.norm1.bias": [
+            64
+        ],
+        "encoder.layers.1.norm2.weight": [
+            64
+        ],
+        "encoder.layers.1.norm2.bias": [
+            64
+        ],
+        "classifier.0.weight": [
+            64
+        ],
+        "classifier.0.bias": [
+            64
+        ],
+        "classifier.1.weight": [
+            32,
+            64
+        ],
+        "classifier.1.bias": [
+            32
+        ],
+        "classifier.4.weight": [
+            1,
+            32
+        ],
+        "classifier.4.bias": [
+            1
+        ]
+    },
+    "checkpoint": "deployment_export/recovered_state_dicts/clientiq_churn_transformer_state_dict.pth"
+}

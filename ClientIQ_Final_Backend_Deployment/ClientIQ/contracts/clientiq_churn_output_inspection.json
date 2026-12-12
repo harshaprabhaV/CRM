@@ -1,0 +1,12 @@
+{
+    "architecture_source": "deployment_export/model_architectures/churn_transformer_architecture.py",
+    "input_shape": [
+        8,
+        10,
+        1
+    ],
+    "output_type": "Tensor",
+    "output_shape": [
+        8
+    ]
+}

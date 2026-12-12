@@ -1,0 +1,26 @@
+{
+    "project": "ClientIQ",
+    "package_version": "1.0",
+    "deployment_target": "VSCode + FastAPI + Streamlit",
+    "backend_framework": "PyTorch",
+    "inference_modules": [
+        "Customer Churn Prediction",
+        "Review Sentiment Analysis",
+        "Product Recommendations",
+        "Sales Forecasting",
+        "Customer Segmentation",
+        "Unified CRM Intelligence",
+        "Customer Journey Analytics"
+    ],
+    "experimental_modules": [
+        "Customer Lifetime Value Prediction"
+    ],
+    "pending_data_modules": [
+        "Lead Conversion Prediction - labelled dataset required"
+    ],
+    "contracts_copied": 8,
+    "architectures_copied": 9,
+    "assets_copied": 33,
+    "reports_copied": 6,
+    "customer_records": 7663
+}

@@ -1,0 +1,387 @@
+[
+    {
+        "file": "architectures/checkpoint_structure_inspection.json",
+        "size_bytes": 3764,
+        "sha256": "8f88bb5233e9616cbfee869c2dc3080641dd0ab3c25af99a289aa90977c01f12"
+    },
+    {
+        "file": "architectures/churn_gru_architecture.py",
+        "size_bytes": 743,
+        "sha256": "240c1782b73448aad0eef4222505e4fe5dff6459343e462399035b495f7e2f9f"
+    },
+    {
+        "file": "architectures/churn_transformer_architecture.py",
+        "size_bytes": 1067,
+        "sha256": "bddf2f39b7f295244bd2eea18f8e980e1537e444260453c669e68e3f8c19bdf5"
+    },
+    {
+        "file": "architectures/clientiq_architecture_manifest.json",
+        "size_bytes": 53260,
+        "sha256": "ef7d55539f121dadb89434328aa2589c3093ca6d02ee0cc78df166dec3eca105"
+    },
+    {
+        "file": "architectures/clientiq_checkpoint_manifest.json",
+        "size_bytes": 14035,
+        "sha256": "f75fbf863c93a3dc64d494834d2dae69e67dada80b14ce68f85176aadf7aedb3"
+    },
+    {
+        "file": "architectures/clientiq_model_source_export_status.json",
+        "size_bytes": 1852,
+        "sha256": "b070433ccaf979dfab3063f3dd02aaef4e9510b69d35e84d28178f6349d44f65"
+    },
+    {
+        "file": "architectures/clv_gru_architecture.py",
+        "size_bytes": 717,
+        "sha256": "ca47b023fa0c93e9f5af8f00c27d9d4fad321065a5a9019ed5b1016d8073e45d"
+    },
+    {
+        "file": "architectures/clv_transformer_architecture.py",
+        "size_bytes": 1158,
+        "sha256": "6def00e291d2b914b326d7f69a4f199108c03a9c79a4822003ae6791000806e3"
+    },
+    {
+        "file": "architectures/model_source_recovery_audit.json",
+        "size_bytes": 2326,
+        "sha256": "3657d58b0d0a3312c1eec1efdd103b1b5acd7477038324539b70a5876052adc1"
+    },
+    {
+        "file": "architectures/recommendation_gru_architecture.py",
+        "size_bytes": 981,
+        "sha256": "854205336f79c8df517179f3578c7372e12d44f22d47013bffbb5e7b4d44977e"
+    },
+    {
+        "file": "architectures/sales_gru_architecture.py",
+        "size_bytes": 655,
+        "sha256": "6231e9b4643399af449f39dec128bdc4656a799a5fb81bdc388efc49fd8919f0"
+    },
+    {
+        "file": "architectures/sales_lstm_architecture.py",
+        "size_bytes": 625,
+        "sha256": "db81a05a8ad40046ebc8b67d7ca3b33cbf09a3d8946eedd430e977fedd66e510"
+    },
+    {
+        "file": "architectures/sales_transformer_architecture.py",
+        "size_bytes": 1233,
+        "sha256": "9d8c5d2ad6e7d3b83779eec7e37a125df87f97c5e41bc46db20f73e6aa7d39d1"
+    },
+    {
+        "file": "architectures/sentiment_transformer_architecture.py",
+        "size_bytes": 1760,
+        "sha256": "dc407ac7e9a8efebee3314d6582e556926c856f71594678ea14f6eea99edffaf"
+    },
+    {
+        "file": "assets/churn/CHURN_DECISION_THRESHOLD.pkl",
+        "size_bytes": 21,
+        "sha256": "3a95f6d1bafae2b09bc184c9698faa02e422d1f2cc40c879d2002d36d5163f69"
+    },
+    {
+        "file": "assets/churn/CHURN_FEATURES.pkl",
+        "size_bytes": 195,
+        "sha256": "4da93c05c324628e38dc165709ed81df1d2faf3bc53866565b6cb94f516c4734"
+    },
+    {
+        "file": "assets/churn/CHURN_THRESHOLD_CONFIG.pkl",
+        "size_bytes": 159,
+        "sha256": "26b2003d3df8bc7245fbc79d62db58c12a5a21379df421af5e574e28eddbf173"
+    },
+    {
+        "file": "assets/churn/SELECTED_CHURN_THRESHOLD.pkl",
+        "size_bytes": 21,
+        "sha256": "3a95f6d1bafae2b09bc184c9698faa02e422d1f2cc40c879d2002d36d5163f69"
+    },
+    {
+        "file": "assets/churn/feature_medians.pkl",
+        "size_bytes": 1640,
+        "sha256": "033d703f8245730c782223b49b906f06ae9cce8246d337f39e2c23994a152ec5"
+    },
+    {
+        "file": "assets/churn/transformer_scaler.pkl",
+        "size_bytes": 855,
+        "sha256": "68b887504a2fd2f9e59bd873b6fef76139f55c837f8b41d0e45c9772f2e68e0e"
+    },
+    {
+        "file": "assets/clv/CLV_MODEL_FEATURES.pkl",
+        "size_bytes": 270,
+        "sha256": "94d8cdd46e62ccd577c87b6818be34ad7669fb31bd81e5046e8c167b862111d7"
+    },
+    {
+        "file": "assets/clv/CLV_PREPROCESSING_CONFIG.pkl",
+        "size_bytes": 435,
+        "sha256": "d063afe98b41f19d79c8d56c9fc85b6654d869731ceb063f77615e591cd6a5f4"
+    },
+    {
+        "file": "assets/clv/CLV_SCALER.pkl",
+        "size_bytes": 903,
+        "sha256": "7c2185334f6924c8f13ec5f0ddb58601b21c3006b5fffc1c4be234057ccbd0ef"
+    },
+    {
+        "file": "assets/clv/CLV_TEMPORAL_FEATURES.pkl",
+        "size_bytes": 181,
+        "sha256": "341b0bc16044f71fb18e3be6ad8c6b09903ec525faa0079a0b5e2e9f4f8ab73f"
+    },
+    {
+        "file": "assets/clv/CLV_TEMPORAL_SCALER.pkl",
+        "size_bytes": 1223,
+        "sha256": "d11f52b93d314f2971180f1139056739530d0d1c01355e3b8c1a63a9c5cd32c2"
+    },
+    {
+        "file": "assets/inference_asset_manifest.json",
+        "size_bytes": 6370,
+        "sha256": "c1b35ec27b1e28c1fbd83ef575cd9e78c7b8f5980b4fdd4bac55a791eefca783"
+    },
+    {
+        "file": "assets/inference_asset_metadata.json",
+        "size_bytes": 742,
+        "sha256": "93b5aab3a21c581043db2793987aac50e687f747d04c8f17227f90d4263ae5a7"
+    },
+    {
+        "file": "assets/inference_asset_verification.csv",
+        "size_bytes": 881,
+        "sha256": "51fc7dc9692d5bb60a157a1bd69ee9235c55756458ad382a329543d40b7f9e9e"
+    },
+    {
+        "file": "assets/missing_inference_assets.json",
+        "size_bytes": 2,
+        "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    },
+    {
+        "file": "assets/recommendation/MAX_SEQUENCE_LENGTH.pkl",
+        "size_bytes": 5,
+        "sha256": "5a47034f125eea32fd3e04e6bcf4cc49b4d120eda91c92e281749eb62a293441"
+    },
+    {
+        "file": "assets/recommendation/NON_PRODUCT_CODES.pkl",
+        "size_bytes": 84,
+        "sha256": "a9dbe85adcae40bfa6605c9cf468000df99bb90379f05e0fe75ed8604c0fb1d0"
+    },
+    {
+        "file": "assets/recommendation/RECOMMENDATION_MAX_VOCAB.pkl",
+        "size_bytes": 15,
+        "sha256": "94d5d66a4754dc8eaff30e086d83981e251eb865f7da620f98559c5892d290c4"
+    },
+    {
+        "file": "assets/recommendation/REC_ID_TO_PRODUCT.pkl",
+        "size_bytes": 33247,
+        "sha256": "b91c08383309711dbea929573969ef1530333d2c7e94808eff10b681f989615f"
+    },
+    {
+        "file": "assets/recommendation/REC_PRODUCT_VOCAB.pkl",
+        "size_bytes": 33247,
+        "sha256": "97fc891e3f693d795860dccb64ea13e11b0ceb0812de8495c251ef48a3721740"
+    },
+    {
+        "file": "assets/recommendation/REC_VOCAB_SIZE.pkl",
+        "size_bytes": 15,
+        "sha256": "64d8325a62e084a45ee850b00b0048d6fca857fa3a47604f2800fe3b6cb006e1"
+    },
+    {
+        "file": "assets/recommendation/VALID_RECOMMENDATION_PRODUCTS.pkl",
+        "size_bytes": 38332,
+        "sha256": "e89e638cef7b41c53cdfad753730eba4e846b98f329339d92faa0e21fc315b6c"
+    },
+    {
+        "file": "assets/sales/SALES_FEATURES.pkl",
+        "size_bytes": 111,
+        "sha256": "22dd9db76ccb80d784198d04ff561fec495a59cd3ba640f9cd44a773de6963f2"
+    },
+    {
+        "file": "assets/sales/SALES_FEATURE_SCALER.pkl",
+        "size_bytes": 759,
+        "sha256": "365384ccfac57052b30aa5b52e1dc64014c261ec036ef14e7453cdf4c87c6019"
+    },
+    {
+        "file": "assets/sales/SALES_TARGET_SCALER.pkl",
+        "size_bytes": 623,
+        "sha256": "5eaecf2e70d098724ac59e8cf1f8c761400f22b36e4295a91452b452f936f3a3"
+    },
+    {
+        "file": "assets/sales/SELECTED_SALES_MODEL.pkl",
+        "size_bytes": 19,
+        "sha256": "c514551f5b147752748ad1eccfeb4b2cdcf233e39acea69d223e3e07541dfaae"
+    },
+    {
+        "file": "assets/sentiment/MAX_VOCAB_SIZE.pkl",
+        "size_bytes": 15,
+        "sha256": "0984047efcfbd6ce87f5ff728f8516f8b4b12b7d0875dd95330d5a225f824557"
+    },
+    {
+        "file": "assets/sentiment/SENTIMENT_CONFIG.pkl",
+        "size_bytes": 177,
+        "sha256": "01c2e1fd9107d475f004e28d11baccc78c087bd3e4e463cdb55ef4bc80b4612d"
+    },
+    {
+        "file": "assets/sentiment/SENTIMENT_VOCAB.pkl",
+        "size_bytes": 151916,
+        "sha256": "5dc1bbe7b1e5d3923853b1bf02df3aae151b1e05c9a2347010ce851969488a0e"
+    },
+    {
+        "file": "assets/sequence/MAX_SEQUENCE_LENGTH.pkl",
+        "size_bytes": 5,
+        "sha256": "5a47034f125eea32fd3e04e6bcf4cc49b4d120eda91c92e281749eb62a293441"
+    },
+    {
+        "file": "assets/sequence/NUM_FEATURES.pkl",
+        "size_bytes": 5,
+        "sha256": "4b9c3715e8589576b79e61d8eb334ac881644ed6d55a92381ab4070c12e31ec3"
+    },
+    {
+        "file": "assets/sequence/SEQUENCE_FEATURES.pkl",
+        "size_bytes": 228,
+        "sha256": "fd21af9143240da8adce25b43bcca51f9aaef3bf849462cef22e2412b74a8fca"
+    },
+    {
+        "file": "assets/sequence/sequence_scaler.pkl",
+        "size_bytes": 863,
+        "sha256": "3843eb9a3b12ea2215df26a59f406092bd3abbcfbdbff047d9f6d008a0e8851c"
+    },
+    {
+        "file": "contracts/clientiq_churn_inference_spec.json",
+        "size_bytes": 3967,
+        "sha256": "c952628784ca2dd92400c5b4336d7e42841d115f4f0251200368f8455bee207a"
+    },
+    {
+        "file": "contracts/clientiq_churn_output_inspection.json",
+        "size_bytes": 233,
+        "sha256": "c0ffe4527e3456fc3e2fc5bb00b2212cf0cb66bc199debc5e1187b56de00e54c"
+    },
+    {
+        "file": "contracts/clientiq_clv_inference_spec.json",
+        "size_bytes": 2199,
+        "sha256": "e503052e8cbf23135cfc5e492c3085ff510fdbd73bbfad2c8c33d52212663eb2"
+    },
+    {
+        "file": "contracts/clientiq_inference_contract.json",
+        "size_bytes": 28558,
+        "sha256": "45215e4ce61fd83c537e51973fd4fde9cfd52986106e80e41bc907aa81c9a451"
+    },
+    {
+        "file": "contracts/clientiq_multiformat_asset_audit.csv",
+        "size_bytes": 1699,
+        "sha256": "087cb95fea672c312653c2e6c06e3389dca43c9cb860f1eccdc13b8e4411dbd1"
+    },
+    {
+        "file": "contracts/clientiq_recommendation_inference_spec.json",
+        "size_bytes": 2267,
+        "sha256": "6025785fdf5b6635a2e155e7d945d9e9e0d3e29ed5e09d206c4d94334c8e0fa6"
+    },
+    {
+        "file": "contracts/clientiq_sales_inference_spec.json",
+        "size_bytes": 528,
+        "sha256": "58d1e6a689a3622cd60bbb7878d96cf4211614001088824453ab9686cdada3da"
+    },
+    {
+        "file": "contracts/clientiq_sentiment_inference_spec.json",
+        "size_bytes": 1171,
+        "sha256": "e467f94854de71a89ae03d62c8ca746a400347b60d8811415d5985e57c1ea01c"
+    },
+    {
+        "file": "contracts/clientiq_sentiment_tokenizer_audit.json",
+        "size_bytes": 8257,
+        "sha256": "b4ef79a020a7e8035971e39fcdd263b458268ae6845f8e44404e1a2c2a128471"
+    },
+    {
+        "file": "deployment_manifest.json",
+        "size_bytes": 752,
+        "sha256": "2091faa175939a78374bc37c9df60b5955f81ee134d1ae4d39cd03cb2ca4dc28"
+    },
+    {
+        "file": "outputs/clientiq_customer_churn_predictions.csv",
+        "size_bytes": 299524,
+        "sha256": "a3215b5777ff4fba0629eeb4078d886946b665025478e7e198dbb82c18078977"
+    },
+    {
+        "file": "outputs/clientiq_next_month_sales_forecast.csv",
+        "size_bytes": 118,
+        "sha256": "1a016ee46d38c3b582199db4be6a5ec80fd37d13686180cfb9621da45e38c111"
+    },
+    {
+        "file": "outputs/clientiq_recommendation_inference_batch.csv",
+        "size_bytes": 32307,
+        "sha256": "c2834560c7993ab8fce4b8521f509871ebb16578b9730d2dc33fbaa17eace325"
+    },
+    {
+        "file": "outputs/clientiq_recommendation_inference_sample.csv",
+        "size_bytes": 267,
+        "sha256": "a493c03b8efb5b79eb23a82fc5e79a586a15c90680155a82257ff5cb2fc58584"
+    },
+    {
+        "file": "outputs/clientiq_sentiment_batch_predictions.csv",
+        "size_bytes": 13191,
+        "sha256": "ac6b6cf763fe74b933a18753a9790f3c0d5988a8085fd41979703fd6bdb72a1f"
+    },
+    {
+        "file": "outputs/clientiq_sentiment_inference_samples.csv",
+        "size_bytes": 464,
+        "sha256": "ee2093b75d8378d39de99478cc9855916da2ec2bcb6cf8b8192dafe8ec5b713b"
+    },
+    {
+        "file": "outputs/clientiq_unified_customer_intelligence.csv",
+        "size_bytes": 2806480,
+        "sha256": "4458f2bcd22e8a961ce26a2e1728b829fcaceca1021c93ca3e157ec35a7d4e86"
+    },
+    {
+        "file": "reports/clientiq_cell90_validation_summary.json",
+        "size_bytes": 387,
+        "sha256": "cdb2320e3f7474051cccaf455802d2ccb9628265c45240a3da5e3005b2bed075"
+    },
+    {
+        "file": "reports/clientiq_churn_inference_summary.json",
+        "size_bytes": 421,
+        "sha256": "1d99209e94044267f89fa054eab17b82f405dacba3689642417681178f845f76"
+    },
+    {
+        "file": "reports/clientiq_customer_journey_kpis.json",
+        "size_bytes": 442,
+        "sha256": "d783a81aca27f1c9c84cdd087da54be4272ecace0717db88f31aa7d5d3ec0950"
+    },
+    {
+        "file": "reports/clientiq_dashboard_kpis.json",
+        "size_bytes": 565,
+        "sha256": "42711de5b0a694e707724b4cdc14bcbe460fece35b407604a534a31ff1b08942"
+    },
+    {
+        "file": "reports/clientiq_final_backend_summary.json",
+        "size_bytes": 587,
+        "sha256": "7ff15c13cf5bddca951f1f79e890fcdb202ef2a3ae6d41a429f043816b556a8a"
+    },
+    {
+        "file": "reports/clientiq_recommendation_inference_summary.json",
+        "size_bytes": 399,
+        "sha256": "634e5367a8795f3b7f0cd09ae1486b3aa47dbba4ff3cd6e35c9ee9201a353d46"
+    },
+    {
+        "file": "reports/clientiq_sales_forecasting_final_audit.json",
+        "size_bytes": 2273,
+        "sha256": "e2156f6b47292215832c54e3287cf33ab3f302ad36ab4b695d6920502c47eb55"
+    },
+    {
+        "file": "reports/clientiq_sales_inference_summary.json",
+        "size_bytes": 558,
+        "sha256": "91f249347df0b82dba0c935e926aed86e05cadba8513a5f1e68ec7b90680895f"
+    },
+    {
+        "file": "reports/clientiq_sentiment_inference_summary.json",
+        "size_bytes": 439,
+        "sha256": "ac61f192915c775c4649a52c2031a041ca5f09dc9f0c9da0fd36137f01bee110"
+    },
+    {
+        "file": "reports/clientiq_unified_churn_summary.csv",
+        "size_bytes": 159,
+        "sha256": "2cc117d1c045ba3ecc85e480873341434cb9c2a9d1ea8c8ed1cfa01227e18e12"
+    },
+    {
+        "file": "reports/clientiq_unified_crm_metadata.json",
+        "size_bytes": 533,
+        "sha256": "6d38d1576fa1bc891ae672aaf802012869643cd9b8fa7c9a96b446d54171af72"
+    },
+    {
+        "file": "reports/clientiq_unified_crm_priority_summary.csv",
+        "size_bytes": 299,
+        "sha256": "839c4eb7fd4cf0e4140aaf10bb0cf97ed52024c7c45fc8d663c338b39793382a"
+    },
+    {
+        "file": "reports/clientiq_unified_integration_metadata.json",
+        "size_bytes": 553,
+        "sha256": "b6dbf67a975bf224937b8224070d32201929e8f8b77759a4aaf894badf7366bf"
+    }
+]

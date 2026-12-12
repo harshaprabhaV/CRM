@@ -1,0 +1,15 @@
+{
+    "customers_scored": 8000,
+    "decision_threshold": 0.7,
+    "predicted_churn_count": 1036,
+    "predicted_churn_rate": 0.1295,
+    "risk_band_counts": {
+        "low": 3809,
+        "medium": 2415,
+        "high": 1776
+    },
+    "mean_churn_probability": 0.4164787739254534,
+    "median_churn_probability": 0.34285199642181396,
+    "comparison_customers": 7663,
+    "mean_absolute_difference_from_previous": 0.0
+}

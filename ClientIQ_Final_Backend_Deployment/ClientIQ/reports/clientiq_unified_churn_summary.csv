@@ -1,0 +1,4 @@
+risk_band,customers,average_churn_probability,predicted_churn
+high,1693,0.682501806092558,991
+low,3652,0.33005118207661244,0
+medium,2318,0.35769128881722717,0

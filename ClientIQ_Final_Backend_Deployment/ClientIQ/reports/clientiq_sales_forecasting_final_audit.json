@@ -1,0 +1,69 @@
+{
+    "module": "ClientIQ Sales Forecasting",
+    "status": "Completed - Experimental",
+    "dataset_records": 75,
+    "date_start": "2020-01-01",
+    "date_end": "2026-03-01",
+    "features": [
+        "revenue_usd",
+        "orders",
+        "avg_order_value",
+        "avg_discount_pct",
+        "unique_customers",
+        "new_customers"
+    ],
+    "lookback_months": 12,
+    "split_sizes": {
+        "training": 39,
+        "validation": 12,
+        "testing": 12
+    },
+    "validation_losses": {
+        "GRU": 0.642899,
+        "LSTM": 0.63034,
+        "Transformer": 0.819381
+    },
+    "validation_selected_model": "LSTM",
+    "best_test_model_observed": "Transformer",
+    "test_metrics": {
+        "GRU": {
+            "MAE": 4959.20166015625,
+            "RMSE": 5954.420878641347,
+            "R2": -0.7100340127944946,
+            "MAPE_percent": 12.931306838989258
+        },
+        "LSTM": {
+            "MAE": 5486.30078125,
+            "RMSE": 6431.901429592963,
+            "R2": -0.9952828884124756,
+            "MAPE_percent": 14.380200386047363
+        },
+        "Transformer": {
+            "MAE": 4592.60205078125,
+            "RMSE": 5603.623827488779,
+            "R2": -0.5144803524017334,
+            "MAPE_percent": 11.911622047424316
+        },
+        "Seasonal Naive": {
+            "MAE": 6576.712513020833,
+            "RMSE": 7308.585120987787,
+            "R2": -1.5762756777537819,
+            "MAPE_percent": 17.34053108904463
+        }
+    },
+    "mae_improvement_over_seasonal_naive_percent": {
+        "GRU": 24.59,
+        "LSTM": 16.58,
+        "Transformer": 30.17
+    },
+    "limitations": [
+        "Only 75 monthly observations are available.",
+        "Training contains only 39 sequences.",
+        "Test evaluation contains only 12 months.",
+        "All neural models have negative test R2.",
+        "The validation-selected model differs from the best test model.",
+        "No independent external dataset validation was performed.",
+        "Forecasting performance is experimental and not production validated."
+    ],
+    "model_selection_policy": "LSTM retained because it achieved the lowest validation loss. Transformer's lower test MAE is reported but is not used to change the validation-based selection."
+}

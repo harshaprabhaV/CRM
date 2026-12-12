@@ -1,0 +1,15 @@
+{
+    "total_orders": 99441,
+    "unique_customers": 96096,
+    "delivered_orders_by_status": 96478,
+    "canceled_orders": 625,
+    "unavailable_orders": 609,
+    "cancellation_rate_pct": 0.63,
+    "unavailable_rate_pct": 0.61,
+    "late_deliveries": 7826,
+    "late_delivery_rate_pct": 8.11,
+    "median_purchase_to_delivery_days": 10.22,
+    "repeat_customers": 2997,
+    "one_time_customers": 93099,
+    "repeat_purchase_rate_pct": 3.12
+}

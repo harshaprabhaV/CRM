@@ -1,0 +1,20 @@
+{
+    "customer_count": 7663,
+    "unique_customer_ids": 7663,
+    "churn_predictions_attached": 7663,
+    "historical_value_source_column": "monetary",
+    "high_value_cutoff": 549.8599999999999,
+    "priority_counts": {
+        "Low": 3075,
+        "High": 1863,
+        "Medium": 1726,
+        "Protect Champions": 577,
+        "Critical": 422
+    },
+    "churn_risk_counts": {
+        "low": 3652,
+        "medium": 2318,
+        "high": 1693
+    },
+    "clv_policy": "Experimental CLV excluded from CRM priority calculations."
+}

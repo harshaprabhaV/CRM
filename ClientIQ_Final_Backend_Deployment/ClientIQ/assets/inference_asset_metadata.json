@@ -1,0 +1,15 @@
+{
+    "project": "ClientIQ",
+    "created_at": "2026-11-17T07:11:34",
+    "serialization": "joblib",
+    "asset_directory": "/content/ClientIQ/deployment_export/inference_assets",
+    "modules": {
+        "churn": "Customer churn Transformer preprocessing",
+        "sentiment": "Review sentiment Transformer vocabulary",
+        "recommendation": "Product recommendation mappings",
+        "sales": "Sales forecasting scalers and features",
+        "clv": "Experimental CLV preprocessing assets",
+        "sequence": "Customer sequence preprocessing assets"
+    },
+    "warning": "Only available objects were saved. Missing assets must be reconstructed from the original training workflow before the corresponding API endpoint is enabled."
+}

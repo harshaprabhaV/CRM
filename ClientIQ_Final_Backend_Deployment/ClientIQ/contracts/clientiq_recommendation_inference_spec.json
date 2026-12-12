@@ -1,0 +1,32 @@
+{
+    "model_name": "ClientIQ Product Recommendation GRU",
+    "architecture": "ClientIQRecommendationGRU",
+    "forward_signature": "(input_ids)",
+    "parameter_count": 969658,
+    "vocabulary_size": 3002,
+    "vocabulary_entries": 3002,
+    "id_to_product_entries": 3002,
+    "maximum_sequence_length": 128,
+    "recommendation_maximum_length": 30,
+    "maximum_vocabulary_size": 3000,
+    "valid_merchandise_count": 4625,
+    "excluded_product_codes": [
+        "AMAZONFEE",
+        "B",
+        "BANK CHARGES",
+        "C2",
+        "CRUK",
+        "D",
+        "DOT",
+        "M",
+        "POST",
+        "S"
+    ],
+    "encoder_signature": "(customer_id)",
+    "encoder_source": "def encode_product_sequence(customer_id):\n    products = CUSTOMER_PRODUCT_SEQUENCES[customer_id]\n\n    encoded = [\n        REC_PRODUCT_VOCAB.get(product, REC_UNK_ID)\n        for product in products\n    ]\n\n    # Retain most recent purchase history\n    return encoded[-RECOMMENDATION_MAX_LENGTH:]\n",
+    "model_source_file": "deployment_export/model_architectures/recommendation_gru_architecture.py",
+    "model_source": "class ClientIQRecommendationGRU(nn.Module):\n\n    def __init__(\n        self,\n        vocab_size,\n        embedding_dim=128,\n        hidden_dim=128,\n        num_layers=2,\n        dropout=0.20\n    ):\n        super().__init__()\n\n        self.embedding = nn.Embedding(\n            vocab_size,\n            embedding_dim,\n            padding_idx=REC_PAD_ID\n        )\n\n        self.gru = nn.GRU(\n            input_size=embedding_dim,\n            hidden_size=hidden_dim,\n            num_layers=num_layers,\n            batch_first=True,\n            dropout=dropout\n        )\n\n        self.dropout = nn.Dropout(dropout)\n\n        self.output = nn.Linear(\n            hidden_dim,\n            vocab_size\n        )\n\n    def forward(self, input_ids):\n\n        embeddings = self.embedding(input_ids)\n\n        _, hidden = self.gru(embeddings)\n\n        final_hidden = hidden[-1]\n\n        final_hidden = self.dropout(final_hidden)\n\n        logits = self.output(final_hidden)\n\n        return logits\n\n\n",
+    "padding_id": 0,
+    "unknown_id": 1,
+    "checkpoint": "checkpoints/gru/clientiq_product_recommendation_gru.pth"
+}

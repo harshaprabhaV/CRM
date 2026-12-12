@@ -1,0 +1,47 @@
+[
+    {
+        "model": "churn_gru",
+        "class": "ClientIQChurnGRU",
+        "source_export_status": "Source unavailable through inspect; class definition must be preserved separately"
+    },
+    {
+        "model": "churn_transformer",
+        "class": "ClientIQFeatureTransformer",
+        "source_export_status": "Source unavailable through inspect; class definition must be preserved separately"
+    },
+    {
+        "model": "sentiment_transformer",
+        "class": "ClientIQSentimentTransformer",
+        "source_export_status": "Source unavailable through inspect; class definition must be preserved separately"
+    },
+    {
+        "model": "recommendation_gru",
+        "class": "ClientIQRecommendationGRU",
+        "source_export_status": "Source unavailable through inspect; class definition must be preserved separately"
+    },
+    {
+        "model": "sales_gru",
+        "class": "ClientIQSalesGRU",
+        "source_export_status": "Source unavailable through inspect; class definition must be preserved separately"
+    },
+    {
+        "model": "sales_lstm",
+        "class": "ClientIQSalesLSTM",
+        "source_export_status": "Source unavailable through inspect; class definition must be preserved separately"
+    },
+    {
+        "model": "sales_transformer",
+        "class": "ClientIQSalesTransformer",
+        "source_export_status": "Source unavailable through inspect; class definition must be preserved separately"
+    },
+    {
+        "model": "clv_gru",
+        "class": "ClientIQCLVGRU",
+        "source_export_status": "Source unavailable through inspect; class definition must be preserved separately"
+    },
+    {
+        "model": "clv_transformer",
+        "class": "ClientIQCLVTransformer",
+        "source_export_status": "Source unavailable through inspect; class definition must be preserved separately"
+    }
+]

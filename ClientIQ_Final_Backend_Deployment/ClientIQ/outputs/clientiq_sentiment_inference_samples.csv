@@ -1,0 +1,5 @@
+review_text,sentiment_label,negative_probability,positive_probability,confidence
+produto muito bom recomendo,positive,0.0027768469881266356,0.9972231388092041,0.9972231388092041
+produto ruim e entrega atrasada,negative,0.9297072291374207,0.07029273360967636,0.9297072291374207
+produto chegou antes do prazo,positive,0.002990148263052106,0.9970098733901978,0.9970098733901978
+nao gostei do produto,negative,0.8655339479446411,0.13446609675884247,0.8655339479446411

@@ -1,0 +1,15 @@
+{
+    "crm_customer_profiles": 7663,
+    "journey_customer_profiles": 96096,
+    "crm_customer_key": "customer_id",
+    "journey_customer_key": "customer_unique_id",
+    "crm_sources": [
+        "CUSTOMER_SEGMENTS",
+        "CUSTOMER_CHURN_RISK_FULL",
+        "CUSTOMER_CHURN_EXPLANATIONS"
+    ],
+    "journey_source": "CUSTOMER_JOURNEY_INTELLIGENCE",
+    "cross_dataset_customer_join_performed": false,
+    "lead_conversion_model_status": "Pending genuine labelled dataset",
+    "clv_prediction_status": "Experimental; insufficient predictive signal"
+}

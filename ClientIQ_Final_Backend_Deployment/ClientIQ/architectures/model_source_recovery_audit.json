@@ -1,0 +1,56 @@
+[
+    {
+        "model": "churn_gru",
+        "class_name": "ClientIQChurnGRU",
+        "status": "Recovered from notebook history",
+        "saved_path": "/content/ClientIQ/deployment_export/model_architectures/churn_gru_architecture.py"
+    },
+    {
+        "model": "churn_transformer",
+        "class_name": "ClientIQFeatureTransformer",
+        "status": "Recovered from notebook history",
+        "saved_path": "/content/ClientIQ/deployment_export/model_architectures/churn_transformer_architecture.py"
+    },
+    {
+        "model": "sentiment_transformer",
+        "class_name": "ClientIQSentimentTransformer",
+        "status": "Recovered from notebook history",
+        "saved_path": "/content/ClientIQ/deployment_export/model_architectures/sentiment_transformer_architecture.py"
+    },
+    {
+        "model": "recommendation_gru",
+        "class_name": "ClientIQRecommendationGRU",
+        "status": "Recovered from notebook history",
+        "saved_path": "/content/ClientIQ/deployment_export/model_architectures/recommendation_gru_architecture.py"
+    },
+    {
+        "model": "sales_gru",
+        "class_name": "ClientIQSalesGRU",
+        "status": "Recovered from notebook history",
+        "saved_path": "/content/ClientIQ/deployment_export/model_architectures/sales_gru_architecture.py"
+    },
+    {
+        "model": "sales_lstm",
+        "class_name": "ClientIQSalesLSTM",
+        "status": "Recovered from notebook history",
+        "saved_path": "/content/ClientIQ/deployment_export/model_architectures/sales_lstm_architecture.py"
+    },
+    {
+        "model": "sales_transformer",
+        "class_name": "ClientIQSalesTransformer",
+        "status": "Recovered from notebook history",
+        "saved_path": "/content/ClientIQ/deployment_export/model_architectures/sales_transformer_architecture.py"
+    },
+    {
+        "model": "clv_gru",
+        "class_name": "ClientIQCLVGRU",
+        "status": "Recovered from notebook history",
+        "saved_path": "/content/ClientIQ/deployment_export/model_architectures/clv_gru_architecture.py"
+    },
+    {
+        "model": "clv_transformer",
+        "class_name": "ClientIQCLVTransformer",
+        "status": "Recovered from notebook history",
+        "saved_path": "/content/ClientIQ/deployment_export/model_architectures/clv_transformer_architecture.py"
+    }
+]

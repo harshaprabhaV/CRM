@@ -1,0 +1,37 @@
+{
+    "model_name": "ClientIQ Sentiment Transformer",
+    "architecture": "ClientIQSentimentTransformer",
+    "forward_signature": "(input_ids)",
+    "parameter_count": 1773506,
+    "vocabulary_size": 11720,
+    "maximum_vocabulary_size": 20000,
+    "special_token_ids": {
+        "PAD": 0,
+        "UNK": 1
+    },
+    "training_configuration": {
+        "vocabulary_size": 11720,
+        "max_sequence_length": 128,
+        "pad_token_id": 0,
+        "unknown_token_id": 1,
+        "label_mapping": {
+            "0": "Negative (1\u20132 stars)",
+            "1": "Positive (4\u20135 stars)"
+        }
+    },
+    "tokenizer_candidates": [
+        "make_feature_tokens",
+        "encode_sentiment_text",
+        "SentimentPositionalEncoding",
+        "ClientIQSentimentTransformer",
+        "sentiment_transformer",
+        "encode_product_sequence",
+        "SENTIMENT_INFERENCE_MODEL"
+    ],
+    "checkpoint": "checkpoints/transformer/clientiq_sentiment_transformer.pth",
+    "label_mapping_from_training": {
+        "0": "negative",
+        "1": "positive"
+    },
+    "label_source": "Review ratings: 1\u20132 negative, 4\u20135 positive; neutral rating 3 excluded."
+}

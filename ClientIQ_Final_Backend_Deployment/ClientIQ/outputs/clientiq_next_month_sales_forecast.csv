@@ -1,0 +1,2 @@
+last_observed_month,forecast_month,model,forecast_revenue_usd,lookback_months
+2026-03,2026-04,LSTM,31939.638671875,12

@@ -1,0 +1,15 @@
+{
+    "total_customers": 7663,
+    "total_historical_revenue": 3136404.66,
+    "average_historical_customer_revenue": 409.29,
+    "predicted_churn_customers": 991,
+    "predicted_churn_rate_percent": 12.93,
+    "high_risk_customers": 1694,
+    "medium_risk_customers": 2316,
+    "low_risk_customers": 3653,
+    "critical_priority_customers": 422,
+    "high_priority_customers": 1864,
+    "historical_revenue_of_predicted_churn_customers": 401467.96,
+    "risk_weighted_revenue_exposure_proxy": 1304004.8,
+    "historical_revenue_of_high_risk_customers": 688750.39
+}

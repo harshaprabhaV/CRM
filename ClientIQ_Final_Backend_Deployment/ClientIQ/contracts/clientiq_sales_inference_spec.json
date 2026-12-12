@@ -1,0 +1,20 @@
+{
+    "model": "LSTM",
+    "architecture": "ClientIQSalesLSTM",
+    "forward_signature": "(x)",
+    "features": [
+        "revenue_usd",
+        "orders",
+        "avg_order_value",
+        "avg_discount_pct",
+        "unique_customers",
+        "new_customers"
+    ],
+    "feature_count": 6,
+    "lookback_months": 12,
+    "feature_scaler": "StandardScaler",
+    "target_scaler": "StandardScaler",
+    "feature_count_in_scaler": 6,
+    "target_count_in_scaler": 1,
+    "checkpoint": "checkpoints/lstm/clientiq_sales_lstm.pth"
+}

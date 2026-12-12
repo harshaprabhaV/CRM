@@ -1,0 +1,10 @@
+{
+    "dashboard_recovery_status": "Recovered from outputs/dashboard/clientiq_dashboard_kpis.json",
+    "dashboard_json_path": "/content/ClientIQ/reports/dashboard/clientiq_dashboard_kpis.json",
+    "dashboard_json_readable": true,
+    "validation_checks_passed": 6,
+    "validation_checks_total": 6,
+    "artifacts_found": 18,
+    "artifacts_expected": 18,
+    "missing_artifacts": []
+}

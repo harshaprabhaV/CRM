@@ -1,0 +1,931 @@
+{
+    "project": "ClientIQ",
+    "models": {
+        "churn_gru": {
+            "runtime_variable": "churn_model",
+            "architecture": "ClientIQChurnGRU",
+            "forward_signature": "(x, mask)",
+            "parameter_count": 161793,
+            "parameter_shapes": {
+                "gru.weight_ih_l0": [
+                    384,
+                    11
+                ],
+                "gru.weight_hh_l0": [
+                    384,
+                    128
+                ],
+                "gru.bias_ih_l0": [
+                    384
+                ],
+                "gru.bias_hh_l0": [
+                    384
+                ],
+                "gru.weight_ih_l1": [
+                    384,
+                    128
+                ],
+                "gru.weight_hh_l1": [
+                    384,
+                    128
+                ],
+                "gru.bias_ih_l1": [
+                    384
+                ],
+                "gru.bias_hh_l1": [
+                    384
+                ],
+                "norm.weight": [
+                    128
+                ],
+                "norm.bias": [
+                    128
+                ],
+                "classifier.0.weight": [
+                    64,
+                    128
+                ],
+                "classifier.0.bias": [
+                    64
+                ],
+                "classifier.3.weight": [
+                    1,
+                    64
+                ],
+                "classifier.3.bias": [
+                    1
+                ]
+            }
+        },
+        "churn_transformer": {
+            "runtime_variable": "churn_transformer",
+            "architecture": "ClientIQFeatureTransformer",
+            "forward_signature": "(x)",
+            "parameter_count": 69953,
+            "parameter_shapes": {
+                "position_embedding": [
+                    1,
+                    10,
+                    64
+                ],
+                "feature_projection.weight": [
+                    64,
+                    1
+                ],
+                "feature_projection.bias": [
+                    64
+                ],
+                "encoder.layers.0.self_attn.in_proj_weight": [
+                    192,
+                    64
+                ],
+                "encoder.layers.0.self_attn.in_proj_bias": [
+                    192
+                ],
+                "encoder.layers.0.self_attn.out_proj.weight": [
+                    64,
+                    64
+                ],
+                "encoder.layers.0.self_attn.out_proj.bias": [
+                    64
+                ],
+                "encoder.layers.0.linear1.weight": [
+                    128,
+                    64
+                ],
+                "encoder.layers.0.linear1.bias": [
+                    128
+                ],
+                "encoder.layers.0.linear2.weight": [
+                    64,
+                    128
+                ],
+                "encoder.layers.0.linear2.bias": [
+                    64
+                ],
+                "encoder.layers.0.norm1.weight": [
+                    64
+                ],
+                "encoder.layers.0.norm1.bias": [
+                    64
+                ],
+                "encoder.layers.0.norm2.weight": [
+                    64
+                ],
+                "encoder.layers.0.norm2.bias": [
+                    64
+                ],
+                "encoder.layers.1.self_attn.in_proj_weight": [
+                    192,
+                    64
+                ],
+                "encoder.layers.1.self_attn.in_proj_bias": [
+                    192
+                ],
+                "encoder.layers.1.self_attn.out_proj.weight": [
+                    64,
+                    64
+                ],
+                "encoder.layers.1.self_attn.out_proj.bias": [
+                    64
+                ],
+                "encoder.layers.1.linear1.weight": [
+                    128,
+                    64
+                ],
+                "encoder.layers.1.linear1.bias": [
+                    128
+                ],
+                "encoder.layers.1.linear2.weight": [
+                    64,
+                    128
+                ],
+                "encoder.layers.1.linear2.bias": [
+                    64
+                ],
+                "encoder.layers.1.norm1.weight": [
+                    64
+                ],
+                "encoder.layers.1.norm1.bias": [
+                    64
+                ],
+                "encoder.layers.1.norm2.weight": [
+                    64
+                ],
+                "encoder.layers.1.norm2.bias": [
+                    64
+                ],
+                "classifier.0.weight": [
+                    64
+                ],
+                "classifier.0.bias": [
+                    64
+                ],
+                "classifier.1.weight": [
+                    32,
+                    64
+                ],
+                "classifier.1.bias": [
+                    32
+                ],
+                "classifier.4.weight": [
+                    1,
+                    32
+                ],
+                "classifier.4.bias": [
+                    1
+                ]
+            }
+        },
+        "recommendation_gru": {
+            "runtime_variable": "recommendation_model",
+            "architecture": "ClientIQRecommendationGRU",
+            "forward_signature": "(input_ids)",
+            "parameter_count": 969658,
+            "parameter_shapes": {
+                "embedding.weight": [
+                    3002,
+                    128
+                ],
+                "gru.weight_ih_l0": [
+                    384,
+                    128
+                ],
+                "gru.weight_hh_l0": [
+                    384,
+                    128
+                ],
+                "gru.bias_ih_l0": [
+                    384
+                ],
+                "gru.bias_hh_l0": [
+                    384
+                ],
+                "gru.weight_ih_l1": [
+                    384,
+                    128
+                ],
+                "gru.weight_hh_l1": [
+                    384,
+                    128
+                ],
+                "gru.bias_ih_l1": [
+                    384
+                ],
+                "gru.bias_hh_l1": [
+                    384
+                ],
+                "output.weight": [
+                    3002,
+                    128
+                ],
+                "output.bias": [
+                    3002
+                ]
+            }
+        },
+        "sales_gru": {
+            "runtime_variable": "SALES_GRU_MODEL",
+            "architecture": "ClientIQSalesGRU",
+            "forward_signature": "(x)",
+            "parameter_count": 40897,
+            "parameter_shapes": {
+                "gru.weight_ih_l0": [
+                    192,
+                    6
+                ],
+                "gru.weight_hh_l0": [
+                    192,
+                    64
+                ],
+                "gru.bias_ih_l0": [
+                    192
+                ],
+                "gru.bias_hh_l0": [
+                    192
+                ],
+                "gru.weight_ih_l1": [
+                    192,
+                    64
+                ],
+                "gru.weight_hh_l1": [
+                    192,
+                    64
+                ],
+                "gru.bias_ih_l1": [
+                    192
+                ],
+                "gru.bias_hh_l1": [
+                    192
+                ],
+                "regressor.0.weight": [
+                    32,
+                    64
+                ],
+                "regressor.0.bias": [
+                    32
+                ],
+                "regressor.3.weight": [
+                    1,
+                    32
+                ],
+                "regressor.3.bias": [
+                    1
+                ]
+            }
+        },
+        "sales_lstm": {
+            "runtime_variable": "SALES_LSTM_MODEL",
+            "architecture": "ClientIQSalesLSTM",
+            "forward_signature": "(x)",
+            "parameter_count": 53825,
+            "parameter_shapes": {
+                "lstm.weight_ih_l0": [
+                    256,
+                    6
+                ],
+                "lstm.weight_hh_l0": [
+                    256,
+                    64
+                ],
+                "lstm.bias_ih_l0": [
+                    256
+                ],
+                "lstm.bias_hh_l0": [
+                    256
+                ],
+                "lstm.weight_ih_l1": [
+                    256,
+                    64
+                ],
+                "lstm.weight_hh_l1": [
+                    256,
+                    64
+                ],
+                "lstm.bias_ih_l1": [
+                    256
+                ],
+                "lstm.bias_hh_l1": [
+                    256
+                ],
+                "regressor.0.weight": [
+                    32,
+                    64
+                ],
+                "regressor.0.bias": [
+                    32
+                ],
+                "regressor.3.weight": [
+                    1,
+                    32
+                ],
+                "regressor.3.bias": [
+                    1
+                ]
+            }
+        },
+        "sales_transformer": {
+            "runtime_variable": "SALES_TRANSFORMER_MODEL",
+            "architecture": "ClientIQSalesTransformer",
+            "forward_signature": "(x)",
+            "parameter_count": 5505,
+            "parameter_shapes": {
+                "input_projection.weight": [
+                    24,
+                    6
+                ],
+                "input_projection.bias": [
+                    24
+                ],
+                "positional_encoding.pe": [
+                    1,
+                    100,
+                    24
+                ],
+                "transformer.layers.0.self_attn.in_proj_weight": [
+                    72,
+                    24
+                ],
+                "transformer.layers.0.self_attn.in_proj_bias": [
+                    72
+                ],
+                "transformer.layers.0.self_attn.out_proj.weight": [
+                    24,
+                    24
+                ],
+                "transformer.layers.0.self_attn.out_proj.bias": [
+                    24
+                ],
+                "transformer.layers.0.linear1.weight": [
+                    48,
+                    24
+                ],
+                "transformer.layers.0.linear1.bias": [
+                    48
+                ],
+                "transformer.layers.0.linear2.weight": [
+                    24,
+                    48
+                ],
+                "transformer.layers.0.linear2.bias": [
+                    24
+                ],
+                "transformer.layers.0.norm1.weight": [
+                    24
+                ],
+                "transformer.layers.0.norm1.bias": [
+                    24
+                ],
+                "transformer.layers.0.norm2.weight": [
+                    24
+                ],
+                "transformer.layers.0.norm2.bias": [
+                    24
+                ],
+                "regressor.0.weight": [
+                    24
+                ],
+                "regressor.0.bias": [
+                    24
+                ],
+                "regressor.1.weight": [
+                    16,
+                    24
+                ],
+                "regressor.1.bias": [
+                    16
+                ],
+                "regressor.4.weight": [
+                    1,
+                    16
+                ],
+                "regressor.4.bias": [
+                    1
+                ]
+            }
+        },
+        "clv_gru": {
+            "runtime_variable": "clv_gru_model",
+            "architecture": "ClientIQCLVGRU",
+            "forward_signature": "(x)",
+            "parameter_count": 39937,
+            "parameter_shapes": {
+                "gru.weight_ih_l0": [
+                    192,
+                    1
+                ],
+                "gru.weight_hh_l0": [
+                    192,
+                    64
+                ],
+                "gru.bias_ih_l0": [
+                    192
+                ],
+                "gru.bias_hh_l0": [
+                    192
+                ],
+                "gru.weight_ih_l1": [
+                    192,
+                    64
+                ],
+                "gru.weight_hh_l1": [
+                    192,
+                    64
+                ],
+                "gru.bias_ih_l1": [
+                    192
+                ],
+                "gru.bias_hh_l1": [
+                    192
+                ],
+                "regressor.0.weight": [
+                    32,
+                    64
+                ],
+                "regressor.0.bias": [
+                    32
+                ],
+                "regressor.3.weight": [
+                    1,
+                    32
+                ],
+                "regressor.3.bias": [
+                    1
+                ]
+            }
+        },
+        "clv_transformer": {
+            "runtime_variable": "clv_transformer_model",
+            "architecture": "ClientIQCLVTransformer",
+            "forward_signature": "(x)",
+            "parameter_count": 72193,
+            "parameter_shapes": {
+                "position_embedding": [
+                    1,
+                    12,
+                    64
+                ],
+                "feature_projection.weight": [
+                    64,
+                    1
+                ],
+                "feature_projection.bias": [
+                    64
+                ],
+                "encoder.layers.0.self_attn.in_proj_weight": [
+                    192,
+                    64
+                ],
+                "encoder.layers.0.self_attn.in_proj_bias": [
+                    192
+                ],
+                "encoder.layers.0.self_attn.out_proj.weight": [
+                    64,
+                    64
+                ],
+                "encoder.layers.0.self_attn.out_proj.bias": [
+                    64
+                ],
+                "encoder.layers.0.linear1.weight": [
+                    128,
+                    64
+                ],
+                "encoder.layers.0.linear1.bias": [
+                    128
+                ],
+                "encoder.layers.0.linear2.weight": [
+                    64,
+                    128
+                ],
+                "encoder.layers.0.linear2.bias": [
+                    64
+                ],
+                "encoder.layers.0.norm1.weight": [
+                    64
+                ],
+                "encoder.layers.0.norm1.bias": [
+                    64
+                ],
+                "encoder.layers.0.norm2.weight": [
+                    64
+                ],
+                "encoder.layers.0.norm2.bias": [
+                    64
+                ],
+                "encoder.layers.1.self_attn.in_proj_weight": [
+                    192,
+                    64
+                ],
+                "encoder.layers.1.self_attn.in_proj_bias": [
+                    192
+                ],
+                "encoder.layers.1.self_attn.out_proj.weight": [
+                    64,
+                    64
+                ],
+                "encoder.layers.1.self_attn.out_proj.bias": [
+                    64
+                ],
+                "encoder.layers.1.linear1.weight": [
+                    128,
+                    64
+                ],
+                "encoder.layers.1.linear1.bias": [
+                    128
+                ],
+                "encoder.layers.1.linear2.weight": [
+                    64,
+                    128
+                ],
+                "encoder.layers.1.linear2.bias": [
+                    64
+                ],
+                "encoder.layers.1.norm1.weight": [
+                    64
+                ],
+                "encoder.layers.1.norm1.bias": [
+                    64
+                ],
+                "encoder.layers.1.norm2.weight": [
+                    64
+                ],
+                "encoder.layers.1.norm2.bias": [
+                    64
+                ],
+                "regressor.0.weight": [
+                    64
+                ],
+                "regressor.0.bias": [
+                    64
+                ],
+                "regressor.1.weight": [
+                    64,
+                    64
+                ],
+                "regressor.1.bias": [
+                    64
+                ],
+                "regressor.4.weight": [
+                    1,
+                    64
+                ],
+                "regressor.4.bias": [
+                    1
+                ]
+            }
+        },
+        "sentiment_transformer": {
+            "runtime_variable": "sentiment_transformer",
+            "architecture": "ClientIQSentimentTransformer",
+            "forward_signature": "(input_ids)",
+            "parameter_count": 1773506,
+            "parameter_shapes": {
+                "embedding.weight": [
+                    11720,
+                    128
+                ],
+                "position_encoding.encoding": [
+                    1,
+                    128,
+                    128
+                ],
+                "encoder.layers.0.self_attn.in_proj_weight": [
+                    384,
+                    128
+                ],
+                "encoder.layers.0.self_attn.in_proj_bias": [
+                    384
+                ],
+                "encoder.layers.0.self_attn.out_proj.weight": [
+                    128,
+                    128
+                ],
+                "encoder.layers.0.self_attn.out_proj.bias": [
+                    128
+                ],
+                "encoder.layers.0.linear1.weight": [
+                    256,
+                    128
+                ],
+                "encoder.layers.0.linear1.bias": [
+                    256
+                ],
+                "encoder.layers.0.linear2.weight": [
+                    128,
+                    256
+                ],
+                "encoder.layers.0.linear2.bias": [
+                    128
+                ],
+                "encoder.layers.0.norm1.weight": [
+                    128
+                ],
+                "encoder.layers.0.norm1.bias": [
+                    128
+                ],
+                "encoder.layers.0.norm2.weight": [
+                    128
+                ],
+                "encoder.layers.0.norm2.bias": [
+                    128
+                ],
+                "encoder.layers.1.self_attn.in_proj_weight": [
+                    384,
+                    128
+                ],
+                "encoder.layers.1.self_attn.in_proj_bias": [
+                    384
+                ],
+                "encoder.layers.1.self_attn.out_proj.weight": [
+                    128,
+                    128
+                ],
+                "encoder.layers.1.self_attn.out_proj.bias": [
+                    128
+                ],
+                "encoder.layers.1.linear1.weight": [
+                    256,
+                    128
+                ],
+                "encoder.layers.1.linear1.bias": [
+                    256
+                ],
+                "encoder.layers.1.linear2.weight": [
+                    128,
+                    256
+                ],
+                "encoder.layers.1.linear2.bias": [
+                    128
+                ],
+                "encoder.layers.1.norm1.weight": [
+                    128
+                ],
+                "encoder.layers.1.norm1.bias": [
+                    128
+                ],
+                "encoder.layers.1.norm2.weight": [
+                    128
+                ],
+                "encoder.layers.1.norm2.bias": [
+                    128
+                ],
+                "classifier.0.weight": [
+                    64,
+                    128
+                ],
+                "classifier.0.bias": [
+                    64
+                ],
+                "classifier.3.weight": [
+                    2,
+                    64
+                ],
+                "classifier.3.bias": [
+                    2
+                ]
+            }
+        }
+    },
+    "preprocessing_assets": {
+        "churn/CHURN_DECISION_THRESHOLD.pkl": {
+            "file": "churn/CHURN_DECISION_THRESHOLD.pkl",
+            "type": "float",
+            "loaded_successfully": true
+        },
+        "churn/CHURN_FEATURES.pkl": {
+            "file": "churn/CHURN_FEATURES.pkl",
+            "type": "list",
+            "loaded_successfully": true,
+            "list_size": 10
+        },
+        "churn/CHURN_THRESHOLD_CONFIG.pkl": {
+            "file": "churn/CHURN_THRESHOLD_CONFIG.pkl",
+            "type": "dict",
+            "loaded_successfully": true,
+            "dictionary_size": 5
+        },
+        "churn/SELECTED_CHURN_THRESHOLD.pkl": {
+            "file": "churn/SELECTED_CHURN_THRESHOLD.pkl",
+            "type": "float",
+            "loaded_successfully": true
+        },
+        "churn/feature_medians.pkl": {
+            "file": "churn/feature_medians.pkl",
+            "type": "Series",
+            "loaded_successfully": true,
+            "shape": [
+                10
+            ]
+        },
+        "churn/transformer_scaler.pkl": {
+            "file": "churn/transformer_scaler.pkl",
+            "type": "StandardScaler",
+            "loaded_successfully": true,
+            "n_features_in": 10,
+            "mean_shape": [
+                10
+            ],
+            "scale_shape": [
+                10
+            ]
+        },
+        "clv/CLV_MODEL_FEATURES.pkl": {
+            "file": "clv/CLV_MODEL_FEATURES.pkl",
+            "type": "list",
+            "loaded_successfully": true,
+            "list_size": 12
+        },
+        "clv/CLV_PREPROCESSING_CONFIG.pkl": {
+            "file": "clv/CLV_PREPROCESSING_CONFIG.pkl",
+            "type": "dict",
+            "loaded_successfully": true,
+            "dictionary_size": 5
+        },
+        "clv/CLV_SCALER.pkl": {
+            "file": "clv/CLV_SCALER.pkl",
+            "type": "StandardScaler",
+            "loaded_successfully": true,
+            "n_features_in": 12,
+            "mean_shape": [
+                12
+            ],
+            "scale_shape": [
+                12
+            ]
+        },
+        "clv/CLV_TEMPORAL_FEATURES.pkl": {
+            "file": "clv/CLV_TEMPORAL_FEATURES.pkl",
+            "type": "list",
+            "loaded_successfully": true,
+            "list_size": 8
+        },
+        "clv/CLV_TEMPORAL_SCALER.pkl": {
+            "file": "clv/CLV_TEMPORAL_SCALER.pkl",
+            "type": "StandardScaler",
+            "loaded_successfully": true,
+            "n_features_in": 8,
+            "mean_shape": [
+                8
+            ],
+            "scale_shape": [
+                8
+            ]
+        },
+        "inference_asset_manifest.json": {
+            "file": "inference_asset_manifest.json",
+            "type": "Unknown",
+            "loaded_successfully": false,
+            "error": "91"
+        },
+        "inference_asset_metadata.json": {
+            "file": "inference_asset_metadata.json",
+            "type": "Unknown",
+            "loaded_successfully": false,
+            "error": "123"
+        },
+        "inference_asset_verification.csv": {
+            "file": "inference_asset_verification.csv",
+            "type": "Unknown",
+            "loaded_successfully": false,
+            "error": "118"
+        },
+        "missing_inference_assets.json": {
+            "file": "missing_inference_assets.json",
+            "type": "Unknown",
+            "loaded_successfully": false,
+            "error": "91"
+        },
+        "recommendation/MAX_SEQUENCE_LENGTH.pkl": {
+            "file": "recommendation/MAX_SEQUENCE_LENGTH.pkl",
+            "type": "int",
+            "loaded_successfully": true
+        },
+        "recommendation/NON_PRODUCT_CODES.pkl": {
+            "file": "recommendation/NON_PRODUCT_CODES.pkl",
+            "type": "set",
+            "loaded_successfully": true
+        },
+        "recommendation/RECOMMENDATION_MAX_VOCAB.pkl": {
+            "file": "recommendation/RECOMMENDATION_MAX_VOCAB.pkl",
+            "type": "int",
+            "loaded_successfully": true
+        },
+        "recommendation/REC_ID_TO_PRODUCT.pkl": {
+            "file": "recommendation/REC_ID_TO_PRODUCT.pkl",
+            "type": "dict",
+            "loaded_successfully": true,
+            "dictionary_size": 3002
+        },
+        "recommendation/REC_PRODUCT_VOCAB.pkl": {
+            "file": "recommendation/REC_PRODUCT_VOCAB.pkl",
+            "type": "dict",
+            "loaded_successfully": true,
+            "dictionary_size": 3002
+        },
+        "recommendation/REC_VOCAB_SIZE.pkl": {
+            "file": "recommendation/REC_VOCAB_SIZE.pkl",
+            "type": "int",
+            "loaded_successfully": true
+        },
+        "recommendation/VALID_RECOMMENDATION_PRODUCTS.pkl": {
+            "file": "recommendation/VALID_RECOMMENDATION_PRODUCTS.pkl",
+            "type": "set",
+            "loaded_successfully": true
+        },
+        "sales/SALES_FEATURES.pkl": {
+            "file": "sales/SALES_FEATURES.pkl",
+            "type": "list",
+            "loaded_successfully": true,
+            "list_size": 6
+        },
+        "sales/SALES_FEATURE_SCALER.pkl": {
+            "file": "sales/SALES_FEATURE_SCALER.pkl",
+            "type": "StandardScaler",
+            "loaded_successfully": true,
+            "n_features_in": 6,
+            "mean_shape": [
+                6
+            ],
+            "scale_shape": [
+                6
+            ]
+        },
+        "sales/SALES_TARGET_SCALER.pkl": {
+            "file": "sales/SALES_TARGET_SCALER.pkl",
+            "type": "StandardScaler",
+            "loaded_successfully": true,
+            "n_features_in": 1,
+            "mean_shape": [
+                1
+            ],
+            "scale_shape": [
+                1
+            ]
+        },
+        "sales/SELECTED_SALES_MODEL.pkl": {
+            "file": "sales/SELECTED_SALES_MODEL.pkl",
+            "type": "str",
+            "loaded_successfully": true
+        },
+        "sentiment/MAX_VOCAB_SIZE.pkl": {
+            "file": "sentiment/MAX_VOCAB_SIZE.pkl",
+            "type": "int",
+            "loaded_successfully": true
+        },
+        "sentiment/SENTIMENT_CONFIG.pkl": {
+            "file": "sentiment/SENTIMENT_CONFIG.pkl",
+            "type": "dict",
+            "loaded_successfully": true,
+            "dictionary_size": 5
+        },
+        "sentiment/SENTIMENT_VOCAB.pkl": {
+            "file": "sentiment/SENTIMENT_VOCAB.pkl",
+            "type": "dict",
+            "loaded_successfully": true,
+            "dictionary_size": 11720
+        },
+        "sequence/MAX_SEQUENCE_LENGTH.pkl": {
+            "file": "sequence/MAX_SEQUENCE_LENGTH.pkl",
+            "type": "int",
+            "loaded_successfully": true
+        },
+        "sequence/NUM_FEATURES.pkl": {
+            "file": "sequence/NUM_FEATURES.pkl",
+            "type": "int",
+            "loaded_successfully": true
+        },
+        "sequence/SEQUENCE_FEATURES.pkl": {
+            "file": "sequence/SEQUENCE_FEATURES.pkl",
+            "type": "list",
+            "loaded_successfully": true,
+            "list_size": 11
+        },
+        "sequence/sequence_scaler.pkl": {
+            "file": "sequence/sequence_scaler.pkl",
+            "type": "StandardScaler",
+            "loaded_successfully": true,
+            "n_features_in": 11,
+            "mean_shape": [
+                11
+            ],
+            "scale_shape": [
+                11
+            ]
+        }
+    },
+    "architecture_source_files": [
+        "deployment_export/model_architectures/churn_gru_architecture.py",
+        "deployment_export/model_architectures/churn_transformer_architecture.py",
+        "deployment_export/model_architectures/clv_gru_architecture.py",
+        "deployment_export/model_architectures/clv_transformer_architecture.py",
+        "deployment_export/model_architectures/recommendation_gru_architecture.py",
+        "deployment_export/model_architectures/sales_gru_architecture.py",
+        "deployment_export/model_architectures/sales_lstm_architecture.py",
+        "deployment_export/model_architectures/sales_transformer_architecture.py",
+        "deployment_export/model_architectures/sentiment_transformer_architecture.py"
+    ],
+    "model_count": 9,
+    "asset_count": 33,
+    "all_models_found": true,
+    "all_assets_loaded": false
+}

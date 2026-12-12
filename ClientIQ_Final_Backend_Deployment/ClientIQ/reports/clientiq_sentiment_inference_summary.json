@@ -1,0 +1,16 @@
+{
+    "model": "ClientIQSentimentTransformer",
+    "vocabulary_size": 11720,
+    "maximum_sequence_length": 128,
+    "sample_predictions": 4,
+    "batch_predictions": 100,
+    "batch_sentiment_counts": {
+        "negative": 55,
+        "positive": 45
+    },
+    "label_mapping": {
+        "0": "negative",
+        "1": "positive"
+    },
+    "label_origin": "Training labels derived from review ratings, not manually annotated sentiment."
+}

@@ -1,0 +1,66 @@
+{
+    "module": "Customer Lifetime Value",
+    "status": "EXPERIMENTAL_NOT_PRODUCTION_VALIDATED",
+    "models": {
+        "GRU": {
+            "architecture": "ClientIQCLVGRU",
+            "forward": "(x)",
+            "parameters": 39937
+        },
+        "Transformer": {
+            "architecture": "ClientIQCLVTransformer",
+            "forward": "(x)",
+            "parameters": 72193
+        }
+    },
+    "historical_features": [
+        "historical_orders",
+        "historical_revenue",
+        "average_order_value",
+        "maximum_order_value",
+        "minimum_order_value",
+        "total_quantity",
+        "average_discount",
+        "average_delivery_days",
+        "returned_order_count",
+        "recency_days",
+        "first_purchase_age_days",
+        "active_purchase_days"
+    ],
+    "historical_feature_count": 12,
+    "historical_scaler": "StandardScaler",
+    "temporal_features": [
+        "historical_orders",
+        "historical_revenue",
+        "average_order_value",
+        "maximum_order_value",
+        "minimum_order_value",
+        "active_purchase_days",
+        "recency_days",
+        "customer_age_days"
+    ],
+    "temporal_feature_count": 8,
+    "temporal_scaler": "StandardScaler",
+    "preprocessing_config": {
+        "features": [
+            "historical_orders",
+            "historical_revenue",
+            "average_order_value",
+            "maximum_order_value",
+            "minimum_order_value",
+            "total_quantity",
+            "average_discount",
+            "average_delivery_days",
+            "returned_order_count",
+            "recency_days",
+            "first_purchase_age_days",
+            "active_purchase_days"
+        ],
+        "random_state": 42,
+        "split": "70/15/15 stratified",
+        "target_transform": "log1p for positive revenue",
+        "scaler": "StandardScaler fitted on training data only"
+    },
+    "evaluation_warning": "Neither tested neural CLV model beat the zero-prediction baseline on test MAE. Do not present predictions as reliable customer lifetime value estimates.",
+    "deployment_policy": "Use historical RFM/customer monetary value for CRM. Keep neural CLV inference experimental."
+}

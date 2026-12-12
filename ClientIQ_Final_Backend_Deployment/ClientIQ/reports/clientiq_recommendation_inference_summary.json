@@ -1,0 +1,12 @@
+{
+    "model": "ClientIQRecommendationGRU",
+    "sample_customer_id": "12346",
+    "sample_history_length": 27,
+    "sample_recommendations": 10,
+    "customers_tested": 100,
+    "total_recommendations_generated": 1000,
+    "unique_recommended_products": 264,
+    "all_sample_recommendations_valid": true,
+    "previously_purchased_items_excluded": true,
+    "non_merchandise_items_excluded": true
+}

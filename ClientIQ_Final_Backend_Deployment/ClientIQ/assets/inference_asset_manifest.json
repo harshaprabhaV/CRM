@@ -1,0 +1,205 @@
+[
+    {
+        "module": "churn",
+        "variable": "transformer_scaler",
+        "file": "deployment_export/inference_assets/churn/transformer_scaler.pkl",
+        "size_bytes": 855,
+        "saved": true
+    },
+    {
+        "module": "churn",
+        "variable": "CHURN_FEATURES",
+        "file": "deployment_export/inference_assets/churn/CHURN_FEATURES.pkl",
+        "size_bytes": 195,
+        "saved": true
+    },
+    {
+        "module": "churn",
+        "variable": "CHURN_THRESHOLD_CONFIG",
+        "file": "deployment_export/inference_assets/churn/CHURN_THRESHOLD_CONFIG.pkl",
+        "size_bytes": 159,
+        "saved": true
+    },
+    {
+        "module": "churn",
+        "variable": "SELECTED_CHURN_THRESHOLD",
+        "file": "deployment_export/inference_assets/churn/SELECTED_CHURN_THRESHOLD.pkl",
+        "size_bytes": 21,
+        "saved": true
+    },
+    {
+        "module": "churn",
+        "variable": "feature_medians",
+        "file": "deployment_export/inference_assets/churn/feature_medians.pkl",
+        "size_bytes": 1640,
+        "saved": true
+    },
+    {
+        "module": "churn",
+        "variable": "CHURN_DECISION_THRESHOLD",
+        "file": "deployment_export/inference_assets/churn/CHURN_DECISION_THRESHOLD.pkl",
+        "size_bytes": 21,
+        "saved": true
+    },
+    {
+        "module": "sentiment",
+        "variable": "SENTIMENT_VOCAB",
+        "file": "deployment_export/inference_assets/sentiment/SENTIMENT_VOCAB.pkl",
+        "size_bytes": 151916,
+        "saved": true
+    },
+    {
+        "module": "sentiment",
+        "variable": "SENTIMENT_CONFIG",
+        "file": "deployment_export/inference_assets/sentiment/SENTIMENT_CONFIG.pkl",
+        "size_bytes": 177,
+        "saved": true
+    },
+    {
+        "module": "sentiment",
+        "variable": "MAX_VOCAB_SIZE",
+        "file": "deployment_export/inference_assets/sentiment/MAX_VOCAB_SIZE.pkl",
+        "size_bytes": 15,
+        "saved": true
+    },
+    {
+        "module": "recommendation",
+        "variable": "REC_PRODUCT_VOCAB",
+        "file": "deployment_export/inference_assets/recommendation/REC_PRODUCT_VOCAB.pkl",
+        "size_bytes": 33247,
+        "saved": true
+    },
+    {
+        "module": "recommendation",
+        "variable": "REC_ID_TO_PRODUCT",
+        "file": "deployment_export/inference_assets/recommendation/REC_ID_TO_PRODUCT.pkl",
+        "size_bytes": 33247,
+        "saved": true
+    },
+    {
+        "module": "recommendation",
+        "variable": "RECOMMENDATION_MAX_VOCAB",
+        "file": "deployment_export/inference_assets/recommendation/RECOMMENDATION_MAX_VOCAB.pkl",
+        "size_bytes": 15,
+        "saved": true
+    },
+    {
+        "module": "recommendation",
+        "variable": "REC_VOCAB_SIZE",
+        "file": "deployment_export/inference_assets/recommendation/REC_VOCAB_SIZE.pkl",
+        "size_bytes": 15,
+        "saved": true
+    },
+    {
+        "module": "recommendation",
+        "variable": "MAX_SEQUENCE_LENGTH",
+        "file": "deployment_export/inference_assets/recommendation/MAX_SEQUENCE_LENGTH.pkl",
+        "size_bytes": 5,
+        "saved": true
+    },
+    {
+        "module": "recommendation",
+        "variable": "NON_PRODUCT_CODES",
+        "file": "deployment_export/inference_assets/recommendation/NON_PRODUCT_CODES.pkl",
+        "size_bytes": 84,
+        "saved": true
+    },
+    {
+        "module": "recommendation",
+        "variable": "VALID_RECOMMENDATION_PRODUCTS",
+        "file": "deployment_export/inference_assets/recommendation/VALID_RECOMMENDATION_PRODUCTS.pkl",
+        "size_bytes": 38332,
+        "saved": true
+    },
+    {
+        "module": "sales",
+        "variable": "SALES_FEATURE_SCALER",
+        "file": "deployment_export/inference_assets/sales/SALES_FEATURE_SCALER.pkl",
+        "size_bytes": 759,
+        "saved": true
+    },
+    {
+        "module": "sales",
+        "variable": "SALES_TARGET_SCALER",
+        "file": "deployment_export/inference_assets/sales/SALES_TARGET_SCALER.pkl",
+        "size_bytes": 623,
+        "saved": true
+    },
+    {
+        "module": "sales",
+        "variable": "SALES_FEATURES",
+        "file": "deployment_export/inference_assets/sales/SALES_FEATURES.pkl",
+        "size_bytes": 111,
+        "saved": true
+    },
+    {
+        "module": "sales",
+        "variable": "SELECTED_SALES_MODEL",
+        "file": "deployment_export/inference_assets/sales/SELECTED_SALES_MODEL.pkl",
+        "size_bytes": 19,
+        "saved": true
+    },
+    {
+        "module": "clv",
+        "variable": "CLV_SCALER",
+        "file": "deployment_export/inference_assets/clv/CLV_SCALER.pkl",
+        "size_bytes": 903,
+        "saved": true
+    },
+    {
+        "module": "clv",
+        "variable": "CLV_MODEL_FEATURES",
+        "file": "deployment_export/inference_assets/clv/CLV_MODEL_FEATURES.pkl",
+        "size_bytes": 270,
+        "saved": true
+    },
+    {
+        "module": "clv",
+        "variable": "CLV_PREPROCESSING_CONFIG",
+        "file": "deployment_export/inference_assets/clv/CLV_PREPROCESSING_CONFIG.pkl",
+        "size_bytes": 435,
+        "saved": true
+    },
+    {
+        "module": "clv",
+        "variable": "CLV_TEMPORAL_SCALER",
+        "file": "deployment_export/inference_assets/clv/CLV_TEMPORAL_SCALER.pkl",
+        "size_bytes": 1223,
+        "saved": true
+    },
+    {
+        "module": "clv",
+        "variable": "CLV_TEMPORAL_FEATURES",
+        "file": "deployment_export/inference_assets/clv/CLV_TEMPORAL_FEATURES.pkl",
+        "size_bytes": 181,
+        "saved": true
+    },
+    {
+        "module": "sequence",
+        "variable": "sequence_scaler",
+        "file": "deployment_export/inference_assets/sequence/sequence_scaler.pkl",
+        "size_bytes": 863,
+        "saved": true
+    },
+    {
+        "module": "sequence",
+        "variable": "SEQUENCE_FEATURES",
+        "file": "deployment_export/inference_assets/sequence/SEQUENCE_FEATURES.pkl",
+        "size_bytes": 228,
+        "saved": true
+    },
+    {
+        "module": "sequence",
+        "variable": "MAX_SEQUENCE_LENGTH",
+        "file": "deployment_export/inference_assets/sequence/MAX_SEQUENCE_LENGTH.pkl",
+        "size_bytes": 5,
+        "saved": true
+    },
+    {
+        "module": "sequence",
+        "variable": "NUM_FEATURES",
+        "file": "deployment_export/inference_assets/sequence/NUM_FEATURES.pkl",
+        "size_bytes": 5,
+        "saved": true
+    }
+]

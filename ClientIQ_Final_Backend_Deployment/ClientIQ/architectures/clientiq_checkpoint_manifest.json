@@ -1,0 +1,426 @@
+[
+    {
+        "model": "churn_gru",
+        "checkpoint": "checkpoints/gru/clientiq_churn_gru.pth",
+        "exists": true,
+        "tensor_count": 14,
+        "state_dict_available": true,
+        "tensor_shapes": {
+            "gru.weight_ih_l0": [
+                384,
+                11
+            ],
+            "gru.weight_hh_l0": [
+                384,
+                128
+            ],
+            "gru.bias_ih_l0": [
+                384
+            ],
+            "gru.bias_hh_l0": [
+                384
+            ],
+            "gru.weight_ih_l1": [
+                384,
+                128
+            ],
+            "gru.weight_hh_l1": [
+                384,
+                128
+            ],
+            "gru.bias_ih_l1": [
+                384
+            ],
+            "gru.bias_hh_l1": [
+                384
+            ],
+            "norm.weight": [
+                128
+            ],
+            "norm.bias": [
+                128
+            ],
+            "classifier.0.weight": [
+                64,
+                128
+            ],
+            "classifier.0.bias": [
+                64
+            ],
+            "classifier.3.weight": [
+                1,
+                64
+            ],
+            "classifier.3.bias": [
+                1
+            ]
+        }
+    },
+    {
+        "model": "churn_transformer",
+        "checkpoint": "checkpoints/transformer/clientiq_churn_transformer.pth",
+        "exists": true,
+        "tensor_count": 0,
+        "state_dict_available": false,
+        "error": "Weights only load failed. This file can still be loaded, to do so you have two options, \u001b[1mdo those steps only if you trust the source of the checkpoint\u001b[0m. \n\t(1) In PyTorch 2.6, we changed the default value of the `weights_only` argument in `torch.load` from `False` to `True`. Re-running `torch.load` with `weights_only` set to `False` will likely succeed, but it can result in arbitrary code execution. Do it only if you got the file from a trusted source.\n\t(2) Alternatively, to load with `weights_only=True` please check the recommended steps in the following error message.\n\tWeightsUnpickler error: Unsupported global: GLOBAL numpy._core.multiarray._reconstruct was not an allowed global by default. Please use `torch.serialization.add_safe_globals([numpy._core.multiarray._reconstruct])` or the `torch.serialization.safe_globals([numpy._core.multiarray._reconstruct])` context manager to allowlist this global if you trust this class/function.\n\nCheck the documentation of torch.load to learn more about types accepted by default with weights_only https://pytorch.org/docs/stable/generated/torch.load.html."
+    },
+    {
+        "model": "sentiment_transformer",
+        "checkpoint": "checkpoints/transformer/clientiq_sentiment_transformer.pth",
+        "exists": true,
+        "tensor_count": 30,
+        "state_dict_available": true,
+        "tensor_shapes": {
+            "embedding.weight": [
+                11720,
+                128
+            ],
+            "position_encoding.encoding": [
+                1,
+                128,
+                128
+            ],
+            "encoder.layers.0.self_attn.in_proj_weight": [
+                384,
+                128
+            ],
+            "encoder.layers.0.self_attn.in_proj_bias": [
+                384
+            ],
+            "encoder.layers.0.self_attn.out_proj.weight": [
+                128,
+                128
+            ],
+            "encoder.layers.0.self_attn.out_proj.bias": [
+                128
+            ],
+            "encoder.layers.0.linear1.weight": [
+                256,
+                128
+            ],
+            "encoder.layers.0.linear1.bias": [
+                256
+            ],
+            "encoder.layers.0.linear2.weight": [
+                128,
+                256
+            ],
+            "encoder.layers.0.linear2.bias": [
+                128
+            ],
+            "encoder.layers.0.norm1.weight": [
+                128
+            ],
+            "encoder.layers.0.norm1.bias": [
+                128
+            ],
+            "encoder.layers.0.norm2.weight": [
+                128
+            ],
+            "encoder.layers.0.norm2.bias": [
+                128
+            ],
+            "encoder.layers.1.self_attn.in_proj_weight": [
+                384,
+                128
+            ],
+            "encoder.layers.1.self_attn.in_proj_bias": [
+                384
+            ],
+            "encoder.layers.1.self_attn.out_proj.weight": [
+                128,
+                128
+            ],
+            "encoder.layers.1.self_attn.out_proj.bias": [
+                128
+            ],
+            "encoder.layers.1.linear1.weight": [
+                256,
+                128
+            ],
+            "encoder.layers.1.linear1.bias": [
+                256
+            ],
+            "encoder.layers.1.linear2.weight": [
+                128,
+                256
+            ],
+            "encoder.layers.1.linear2.bias": [
+                128
+            ],
+            "encoder.layers.1.norm1.weight": [
+                128
+            ],
+            "encoder.layers.1.norm1.bias": [
+                128
+            ],
+            "encoder.layers.1.norm2.weight": [
+                128
+            ],
+            "encoder.layers.1.norm2.bias": [
+                128
+            ],
+            "classifier.0.weight": [
+                64,
+                128
+            ],
+            "classifier.0.bias": [
+                64
+            ],
+            "classifier.3.weight": [
+                2,
+                64
+            ],
+            "classifier.3.bias": [
+                2
+            ]
+        }
+    },
+    {
+        "model": "recommendation_gru",
+        "checkpoint": "checkpoints/gru/clientiq_product_recommendation_gru.pth",
+        "exists": true,
+        "tensor_count": 11,
+        "state_dict_available": true,
+        "tensor_shapes": {
+            "embedding.weight": [
+                3002,
+                128
+            ],
+            "gru.weight_ih_l0": [
+                384,
+                128
+            ],
+            "gru.weight_hh_l0": [
+                384,
+                128
+            ],
+            "gru.bias_ih_l0": [
+                384
+            ],
+            "gru.bias_hh_l0": [
+                384
+            ],
+            "gru.weight_ih_l1": [
+                384,
+                128
+            ],
+            "gru.weight_hh_l1": [
+                384,
+                128
+            ],
+            "gru.bias_ih_l1": [
+                384
+            ],
+            "gru.bias_hh_l1": [
+                384
+            ],
+            "output.weight": [
+                3002,
+                128
+            ],
+            "output.bias": [
+                3002
+            ]
+        }
+    },
+    {
+        "model": "sales_gru",
+        "checkpoint": "checkpoints/gru/clientiq_sales_gru.pth",
+        "exists": true,
+        "tensor_count": 12,
+        "state_dict_available": true,
+        "tensor_shapes": {
+            "gru.weight_ih_l0": [
+                192,
+                6
+            ],
+            "gru.weight_hh_l0": [
+                192,
+                64
+            ],
+            "gru.bias_ih_l0": [
+                192
+            ],
+            "gru.bias_hh_l0": [
+                192
+            ],
+            "gru.weight_ih_l1": [
+                192,
+                64
+            ],
+            "gru.weight_hh_l1": [
+                192,
+                64
+            ],
+            "gru.bias_ih_l1": [
+                192
+            ],
+            "gru.bias_hh_l1": [
+                192
+            ],
+            "regressor.0.weight": [
+                32,
+                64
+            ],
+            "regressor.0.bias": [
+                32
+            ],
+            "regressor.3.weight": [
+                1,
+                32
+            ],
+            "regressor.3.bias": [
+                1
+            ]
+        }
+    },
+    {
+        "model": "sales_lstm",
+        "checkpoint": "checkpoints/lstm/clientiq_sales_lstm.pth",
+        "exists": true,
+        "tensor_count": 12,
+        "state_dict_available": true,
+        "tensor_shapes": {
+            "lstm.weight_ih_l0": [
+                256,
+                6
+            ],
+            "lstm.weight_hh_l0": [
+                256,
+                64
+            ],
+            "lstm.bias_ih_l0": [
+                256
+            ],
+            "lstm.bias_hh_l0": [
+                256
+            ],
+            "lstm.weight_ih_l1": [
+                256,
+                64
+            ],
+            "lstm.weight_hh_l1": [
+                256,
+                64
+            ],
+            "lstm.bias_ih_l1": [
+                256
+            ],
+            "lstm.bias_hh_l1": [
+                256
+            ],
+            "regressor.0.weight": [
+                32,
+                64
+            ],
+            "regressor.0.bias": [
+                32
+            ],
+            "regressor.3.weight": [
+                1,
+                32
+            ],
+            "regressor.3.bias": [
+                1
+            ]
+        }
+    },
+    {
+        "model": "sales_transformer",
+        "checkpoint": "checkpoints/transformer/clientiq_sales_transformer.pth",
+        "exists": true,
+        "tensor_count": 21,
+        "state_dict_available": true,
+        "tensor_shapes": {
+            "input_projection.weight": [
+                24,
+                6
+            ],
+            "input_projection.bias": [
+                24
+            ],
+            "positional_encoding.pe": [
+                1,
+                100,
+                24
+            ],
+            "transformer.layers.0.self_attn.in_proj_weight": [
+                72,
+                24
+            ],
+            "transformer.layers.0.self_attn.in_proj_bias": [
+                72
+            ],
+            "transformer.layers.0.self_attn.out_proj.weight": [
+                24,
+                24
+            ],
+            "transformer.layers.0.self_attn.out_proj.bias": [
+                24
+            ],
+            "transformer.layers.0.linear1.weight": [
+                48,
+                24
+            ],
+            "transformer.layers.0.linear1.bias": [
+                48
+            ],
+            "transformer.layers.0.linear2.weight": [
+                24,
+                48
+            ],
+            "transformer.layers.0.linear2.bias": [
+                24
+            ],
+            "transformer.layers.0.norm1.weight": [
+                24
+            ],
+            "transformer.layers.0.norm1.bias": [
+                24
+            ],
+            "transformer.layers.0.norm2.weight": [
+                24
+            ],
+            "transformer.layers.0.norm2.bias": [
+                24
+            ],
+            "regressor.0.weight": [
+                24
+            ],
+            "regressor.0.bias": [
+                24
+            ],
+            "regressor.1.weight": [
+                16,
+                24
+            ],
+            "regressor.1.bias": [
+                16
+            ],
+            "regressor.4.weight": [
+                1,
+                16
+            ],
+            "regressor.4.bias": [
+                1
+            ]
+        }
+    },
+    {
+        "model": "clv_gru",
+        "checkpoint": "checkpoints/gru/clientiq_clv_gru.pth",
+        "exists": true,
+        "tensor_count": 0,
+        "state_dict_available": false,
+        "error": "Weights only load failed. This file can still be loaded, to do so you have two options, \u001b[1mdo those steps only if you trust the source of the checkpoint\u001b[0m. \n\t(1) In PyTorch 2.6, we changed the default value of the `weights_only` argument in `torch.load` from `False` to `True`. Re-running `torch.load` with `weights_only` set to `False` will likely succeed, but it can result in arbitrary code execution. Do it only if you got the file from a trusted source.\n\t(2) Alternatively, to load with `weights_only=True` please check the recommended steps in the following error message.\n\tWeightsUnpickler error: Unsupported global: GLOBAL numpy._core.multiarray._reconstruct was not an allowed global by default. Please use `torch.serialization.add_safe_globals([numpy._core.multiarray._reconstruct])` or the `torch.serialization.safe_globals([numpy._core.multiarray._reconstruct])` context manager to allowlist this global if you trust this class/function.\n\nCheck the documentation of torch.load to learn more about types accepted by default with weights_only https://pytorch.org/docs/stable/generated/torch.load.html."
+    },
+    {
+        "model": "clv_transformer",
+        "checkpoint": "checkpoints/transformer/clientiq_clv_transformer.pth",
+        "exists": true,
+        "tensor_count": 0,
+        "state_dict_available": false,
+        "error": "Weights only load failed. This file can still be loaded, to do so you have two options, \u001b[1mdo those steps only if you trust the source of the checkpoint\u001b[0m. \n\t(1) In PyTorch 2.6, we changed the default value of the `weights_only` argument in `torch.load` from `False` to `True`. Re-running `torch.load` with `weights_only` set to `False` will likely succeed, but it can result in arbitrary code execution. Do it only if you got the file from a trusted source.\n\t(2) Alternatively, to load with `weights_only=True` please check the recommended steps in the following error message.\n\tWeightsUnpickler error: Unsupported global: GLOBAL numpy._core.multiarray._reconstruct was not an allowed global by default. Please use `torch.serialization.add_safe_globals([numpy._core.multiarray._reconstruct])` or the `torch.serialization.safe_globals([numpy._core.multiarray._reconstruct])` context manager to allowlist this global if you trust this class/function.\n\nCheck the documentation of torch.load to learn more about types accepted by default with weights_only https://pytorch.org/docs/stable/generated/torch.load.html."
+    }
+]
